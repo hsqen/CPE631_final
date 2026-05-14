@@ -1,0 +1,4 @@
+run_id,duration_s,path_length_m,avg_speed_mps,encounters,avg_min_dist_human_m,closest_dist_human_m
+nav2_static_1,666.59,14.65,0.022,51,2.66,0.33
+nav2_dynamic_1,72.37,0.00,0.000,0,3.65,1.79
+nav2_dynamic_1,403.11,9.47,0.024,36,2.93,0.33
